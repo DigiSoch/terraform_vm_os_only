@@ -1,0 +1,71 @@
+# =============================================================================
+# Terraform
+# =============================================================================
+
+# Provider plugins and modules (auto-downloaded by "terraform init")
+# Regenerating this is normal - do NOT commit.
+.terraform/
+
+# Terraform state files
+# ⚠️  SENSITIVE - contains VM IPs, passwords, and infrastructure secrets.
+#     Do NOT commit these to GitHub.
+*.tfstate
+*.tfstate.backup
+*.tfstate.*.backup
+
+# Crash log files
+crash.log
+crash.*.log
+
+# CLI configuration file (may contain API tokens)
+.terraformrc
+terraform.rc
+
+# =============================================================================
+# Variable files (may contain passwords, SSH keys, etc.)
+# =============================================================================
+
+# terraform.tfvars can store plain-text secrets like SSH passwords.
+# Keep it local. Use terraform.tfvars.example instead for sharing.
+terraform.tfvars
+*.tfvars
+
+# Override files - same concern as tfvars
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# =============================================================================
+# Vagrant / VirtualBox box files (large binaries)
+# =============================================================================
+
+# Downloaded Vagrant box files - these are large cached downloads,
+# not source code. Re-download or regenerate as needed.
+*.box
+
+# =============================================================================
+# OS & IDE files (personal, not project-specific)
+# =============================================================================
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Continue.dev (IDE AI extension config)
+.continue/
+
+# =============================================================================
+# Environment / Secrets
+# =============================================================================
+
+# Environment variable files (may contain secrets)
+.env
+.env.*
